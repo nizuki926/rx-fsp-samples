@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<azone>
+    <rzone name="R5K574MCBxAE.rzone"/>
+    <partition>
+        <peripheral name="PORT0.RXv3e" group="PORT">
+            <slot name="P000.RXv3e" secure="true"/>
+            <slot name="P001.RXv3e" secure="true"/>
+            <slot name="P002.RXv3e" secure="true"/>
+            <slot name="P003.RXv3e" secure="true"/>
+            <slot name="P004.RXv3e" secure="true"/>
+            <slot name="P005.RXv3e" secure="true"/>
+            <slot name="P006.RXv3e" secure="true"/>
+            <slot name="P007.RXv3e" secure="true"/>
+            <slot name="P008.RXv3e" secure="true"/>
+            <slot name="P009.RXv3e" secure="true"/>
+            <slot name="P010.RXv3e" secure="true"/>
+            <slot name="P011.RXv3e" secure="true"/>
+            <slot name="P012.RXv3e" secure="true"/>
+            <slot name="P013.RXv3e" secure="true"/>
+            <slot name="P014.RXv3e" secure="true"/>
+            <slot name="P015.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT1.RXv3e" group="PORT">
+            <slot name="P100.RXv3e" secure="true"/>
+            <slot name="P101.RXv3e" secure="true"/>
+            <slot name="P102.RXv3e" secure="true"/>
+            <slot name="P103.RXv3e" secure="true"/>
+            <slot name="P104.RXv3e" secure="true"/>
+            <slot name="P105.RXv3e" secure="true"/>
+            <slot name="P106.RXv3e" secure="true"/>
+            <slot name="P107.RXv3e" secure="true"/>
+            <slot name="P108.RXv3e" secure="true"/>
+            <slot name="P109.RXv3e" secure="true"/>
+            <slot name="P110.RXv3e" secure="true"/>
+            <slot name="P111.RXv3e" secure="true"/>
+            <slot name="P112.RXv3e" secure="true"/>
+            <slot name="P113.RXv3e" secure="true"/>
+            <slot name="P114.RXv3e" secure="true"/>
+            <slot name="P115.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT2.RXv3e" group="PORT">
+            <slot name="P200.RXv3e" secure="true"/>
+            <slot name="P201.RXv3e" secure="true"/>
+            <slot name="P202.RXv3e" secure="true"/>
+            <slot name="P203.RXv3e" secure="true"/>
+            <slot name="P204.RXv3e" secure="true"/>
+            <slot name="P205.RXv3e" secure="true"/>
+            <slot name="P206.RXv3e" secure="true"/>
+            <slot name="P207.RXv3e" secure="true"/>
+            <slot name="P208.RXv3e" secure="true"/>
+            <slot name="P209.RXv3e" secure="true"/>
+            <slot name="P210.RXv3e" secure="true"/>
+            <slot name="P211.RXv3e" secure="true"/>
+            <slot name="P212.RXv3e" secure="true"/>
+            <slot name="P213.RXv3e" secure="true"/>
+            <slot name="P214.RXv3e" secure="true"/>
+            <slot name="P215.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT3.RXv3e" group="PORT">
+            <slot name="P300.RXv3e" secure="true"/>
+            <slot name="P301.RXv3e" secure="true"/>
+            <slot name="P302.RXv3e" secure="true"/>
+            <slot name="P303.RXv3e" secure="true"/>
+            <slot name="P304.RXv3e" secure="true"/>
+            <slot name="P305.RXv3e" secure="true"/>
+            <slot name="P306.RXv3e" secure="true"/>
+            <slot name="P307.RXv3e" secure="true"/>
+            <slot name="P308.RXv3e" secure="true"/>
+            <slot name="P309.RXv3e" secure="true"/>
+            <slot name="P310.RXv3e" secure="true"/>
+            <slot name="P311.RXv3e" secure="true"/>
+            <slot name="P312.RXv3e" secure="true"/>
+            <slot name="P315.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT4.RXv3e" group="PORT">
+            <slot name="P400.RXv3e" secure="true"/>
+            <slot name="P401.RXv3e" secure="true"/>
+            <slot name="P402.RXv3e" secure="true"/>
+            <slot name="P403.RXv3e" secure="true"/>
+            <slot name="P404.RXv3e" secure="true"/>
+            <slot name="P405.RXv3e" secure="true"/>
+            <slot name="P406.RXv3e" secure="true"/>
+            <slot name="P407.RXv3e" secure="true"/>
+            <slot name="P408.RXv3e" secure="true"/>
+            <slot name="P409.RXv3e" secure="true"/>
+            <slot name="P410.RXv3e" secure="true"/>
+            <slot name="P411.RXv3e" secure="true"/>
+            <slot name="P412.RXv3e" secure="true"/>
+            <slot name="P413.RXv3e" secure="true"/>
+            <slot name="P414.RXv3e" secure="true"/>
+            <slot name="P415.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT5.RXv3e" group="PORT">
+            <slot name="P500.RXv3e" secure="true"/>
+            <slot name="P501.RXv3e" secure="true"/>
+            <slot name="P502.RXv3e" secure="true"/>
+            <slot name="P503.RXv3e" secure="true"/>
+            <slot name="P504.RXv3e" secure="true"/>
+            <slot name="P505.RXv3e" secure="true"/>
+            <slot name="P506.RXv3e" secure="true"/>
+            <slot name="P507.RXv3e" secure="true"/>
+            <slot name="P508.RXv3e" secure="true"/>
+            <slot name="P509.RXv3e" secure="true"/>
+            <slot name="P510.RXv3e" secure="true"/>
+            <slot name="P511.RXv3e" secure="true"/>
+            <slot name="P512.RXv3e" secure="true"/>
+            <slot name="P513.RXv3e" secure="true"/>
+            <slot name="P514.RXv3e" secure="true"/>
+            <slot name="P515.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT6.RXv3e" group="PORT">
+            <slot name="P600.RXv3e" secure="true"/>
+            <slot name="P601.RXv3e" secure="true"/>
+            <slot name="P602.RXv3e" secure="true"/>
+            <slot name="P603.RXv3e" secure="true"/>
+            <slot name="P604.RXv3e" secure="true"/>
+            <slot name="P605.RXv3e" secure="true"/>
+            <slot name="P606.RXv3e" secure="true"/>
+            <slot name="P607.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT7.RXv3e" group="PORT">
+            <slot name="P700.RXv3e" secure="true"/>
+            <slot name="P701.RXv3e" secure="true"/>
+            <slot name="P702.RXv3e" secure="true"/>
+            <slot name="P703.RXv3e" secure="true"/>
+            <slot name="P704.RXv3e" secure="true"/>
+            <slot name="P705.RXv3e" secure="true"/>
+            <slot name="P706.RXv3e" secure="true"/>
+            <slot name="P707.RXv3e" secure="true"/>
+            <slot name="P708.RXv3e" secure="true"/>
+            <slot name="P709.RXv3e" secure="true"/>
+            <slot name="P710.RXv3e" secure="true"/>
+            <slot name="P711.RXv3e" secure="true"/>
+            <slot name="P712.RXv3e" secure="true"/>
+            <slot name="P713.RXv3e" secure="true"/>
+            <slot name="P714.RXv3e" secure="true"/>
+            <slot name="P715.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT8.RXv3e" group="PORT">
+            <slot name="P800.RXv3e" secure="true"/>
+            <slot name="P801.RXv3e" secure="true"/>
+            <slot name="P802.RXv3e" secure="true"/>
+            <slot name="P803.RXv3e" secure="true"/>
+            <slot name="P804.RXv3e" secure="true"/>
+            <slot name="P805.RXv3e" secure="true"/>
+            <slot name="P806.RXv3e" secure="true"/>
+            <slot name="P807.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT9.RXv3e" group="PORT">
+            <slot name="P900.RXv3e" secure="true"/>
+            <slot name="P901.RXv3e" secure="true"/>
+            <slot name="P902.RXv3e" secure="true"/>
+            <slot name="P903.RXv3e" secure="true"/>
+            <slot name="P904.RXv3e" secure="true"/>
+            <slot name="P905.RXv3e" secure="true"/>
+            <slot name="P906.RXv3e" secure="true"/>
+            <slot name="P907.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTA.RXv3e" group="PORT">
+            <slot name="PA00.RXv3e" secure="true"/>
+            <slot name="PA01.RXv3e" secure="true"/>
+            <slot name="PA02.RXv3e" secure="true"/>
+            <slot name="PA03.RXv3e" secure="true"/>
+            <slot name="PA04.RXv3e" secure="true"/>
+            <slot name="PA05.RXv3e" secure="true"/>
+            <slot name="PA06.RXv3e" secure="true"/>
+            <slot name="PA07.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTB.RXv3e" group="PORT">
+            <slot name="PB00.RXv3e" secure="true"/>
+            <slot name="PB01.RXv3e" secure="true"/>
+            <slot name="PB02.RXv3e" secure="true"/>
+            <slot name="PB03.RXv3e" secure="true"/>
+            <slot name="PB04.RXv3e" secure="true"/>
+            <slot name="PB05.RXv3e" secure="true"/>
+            <slot name="PB06.RXv3e" secure="true"/>
+            <slot name="PB07.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTC.RXv3e" group="PORT">
+            <slot name="PC00.RXv3e" secure="true"/>
+            <slot name="PC01.RXv3e" secure="true"/>
+            <slot name="PC02.RXv3e" secure="true"/>
+            <slot name="PC03.RXv3e" secure="true"/>
+            <slot name="PC04.RXv3e" secure="true"/>
+            <slot name="PC05.RXv3e" secure="true"/>
+            <slot name="PC06.RXv3e" secure="true"/>
+            <slot name="PC07.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTD.RXv3e" group="PORT">
+            <slot name="PD00.RXv3e" secure="true"/>
+            <slot name="PD01.RXv3e" secure="true"/>
+            <slot name="PD02.RXv3e" secure="true"/>
+            <slot name="PD03.RXv3e" secure="true"/>
+            <slot name="PD04.RXv3e" secure="true"/>
+            <slot name="PD05.RXv3e" secure="true"/>
+            <slot name="PD06.RXv3e" secure="true"/>
+            <slot name="PD07.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTE.RXv3e" group="PORT">
+            <slot name="PE00.RXv3e" secure="true"/>
+            <slot name="PE01.RXv3e" secure="true"/>
+            <slot name="PE02.RXv3e" secure="true"/>
+            <slot name="PE03.RXv3e" secure="true"/>
+            <slot name="PE04.RXv3e" secure="true"/>
+            <slot name="PE05.RXv3e" secure="true"/>
+            <slot name="PE06.RXv3e" secure="true"/>
+            <slot name="PE07.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTF.RXv3e" group="PORT">
+            <slot name="PF00.RXv3e" secure="true"/>
+            <slot name="PF01.RXv3e" secure="true"/>
+            <slot name="PF02.RXv3e" secure="true"/>
+            <slot name="PF03.RXv3e" secure="true"/>
+            <slot name="PF04.RXv3e" secure="true"/>
+            <slot name="PF05.RXv3e" secure="true"/>
+            <slot name="PF06.RXv3e" secure="true"/>
+            <slot name="PF07.RXv3e" secure="true"/>
+            <slot name="PF08.RXv3e" secure="true"/>
+            <slot name="PF09.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="PORTG.RXv3e" group="PORT">
+            <slot name="PG00.RXv3e" secure="true"/>
+            <slot name="PG01.RXv3e" secure="true"/>
+            <slot name="PG02.RXv3e" secure="true"/>
+            <slot name="PG03.RXv3e" secure="true"/>
+            <slot name="PG04.RXv3e" secure="true"/>
+            <slot name="PG05.RXv3e" secure="true"/>
+            <slot name="PG06.RXv3e" secure="true"/>
+            <slot name="PG07.RXv3e" secure="true"/>
+            <slot name="PG08.RXv3e" secure="true"/>
+            <slot name="PG09.RXv3e" secure="true"/>
+            <slot name="PG10.RXv3e" secure="true"/>
+            <slot name="PG11.RXv3e" secure="true"/>
+            <slot name="PG12.RXv3e" secure="true"/>
+            <slot name="PG13.RXv3e" secure="true"/>
+            <slot name="PG14.RXv3e" secure="true"/>
+            <slot name="PG15.RXv3e" secure="true"/>
+        </peripheral>
+        <peripheral name="RMAC0.RXv3e" group="RMAC" security="s"/>
+        <peripheral name="CMT0.RXv3e" group="CMT" security="s"/>
+        <peripheral name="ICU.RXv3e">
+            <slot name="IRQ0.RXv3e" secure="true"/>
+            <slot name="IRQ1.RXv3e" secure="true"/>
+            <slot name="IRQ2.RXv3e" secure="true"/>
+            <slot name="IRQ3.RXv3e" secure="true"/>
+            <slot name="IRQ4.RXv3e" secure="true"/>
+            <slot name="IRQ128.RXv3e" secure="true"/>
+            <slot name="IRQ129.RXv3e" secure="true"/>
+        </peripheral>
+    </partition>
+</azone>

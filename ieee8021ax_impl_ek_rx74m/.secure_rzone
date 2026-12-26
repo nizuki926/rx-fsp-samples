@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rzone>
+    <device Dvendor="Renesas" Dname="R5K574M">
+        <processor Pname="RXv3e" Dcore="RXv3e" Dfpu="DP_FPU" Dmpu="1" Dtz="TZ" Ddsp="NO_DSP" Dendian="Configurable" Dclock="600000000" DcoreVersion="r0p1" DnumInterrupts="256" DnumSauRegions="0"/>
+    </device>
+    <resources>
+        <memories>
+            <memory name="RAM_NS" type="RAM" start="0x02000000" physical="0x82000000" size="0x00180000" access="rwx" security="n"/>
+            <memory name="RAM" type="RAM" start="0x82000000" size="0x00180000" access="rwx" security="s"/>
+            <memory name="FLASH_NS" type="ROM" start="0x7FF00000" physical="0xFFF00000" size="0x00100000" access="rx" security="n" info="On chip mram memory @sAlign:0x00008000"/>
+            <memory name="FLASH" type="ROM" start="0xFFF00000" size="0x00100000" access="rx" security="s" info="On chip mram memory @sAlign:0x00008000"/>
+            <memory name="DATA_FLASH_NS" type="ROM" start="0x06900000" physical="0x86900000" size="0x0000C000" access="rx" security="n" info="On chip data mram memory @sAlign:0x00000800"/>
+            <memory name="DATA_FLASH" type="ROM" start="0x86900000" size="0x0000C000" access="rx" security="s" info="On chip data mram memory @sAlign:0x00000800"/>
+            <memory name="SDRAM" type="RAM" start="0x70000000" size="0x08000000" access="rwx" security="n"/>
+            <memory name="XSPI0_CS0" type="ROM" start="0x30000000" size="0x10000000" access="rx" security="n"/>
+            <memory name="XSPI0_CS1" type="ROM" start="0x20000000" size="0x10000000" access="rx" security="n"/>
+            <memory name="XSPI1_CS0" type="ROM" start="0x50000000" size="0x10000000" access="rx" security="n"/>
+            <memory name="XSPI1_CS1" type="ROM" start="0x40000000" size="0x10000000" access="rx" security="n"/>
+            <memory name="LRAM_NS" type="RAM" start="0x00000000" physical="0x80000000" size="0x00040000" access="rwx" security="n"/>
+            <memory name="LRAM" type="RAM" start="0x80000000" size="0x00040000" access="rwx" security="s"/>
+            <memory name="RESET_VECTOR_NS" type="ROM" start="0x7FF7FFFC" physical="0xFFFFFFFC" size="0x00000004" access="rx" security="n"/>
+            <memory name="RESET_VECTOR" type="ROM" start="0xFFFFFFFC" size="0x00000004" access="rx" security="s"/>
+            <memory name="OPTION_SETTING_BANKSEL_NS" type="ROM" start="0x06C4EC60" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_BLSEL_NS" type="ROM" start="0x06C4EC70" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_BPSD0_NS" type="ROM" start="0x06C9F480" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_BLKSWP_NS" type="ROM" start="0x06C9F500" size="0x00000010" access="r" security="n"/>
+            <memory name="OPTION_SETTING_BPS_NS" type="ROM" start="0x06C9F600" size="0x00000040" access="r" security="n"/>
+            <memory name="OPTION_SETTING_BPS_NS_DUAL" type="ROM" start="0x06C9F700" size="0x00000020" access="r" security="n"/>
+            <memory name="OPTION_SETTING_OTP_SOTPMS_NS" type="ROM" start="0x06E20810" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_OFS1_NS" type="ROM" start="0x06E20850" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_OTP_PBPS_NS" type="ROM" start="0x06E20C00" size="0x00000010" access="r" security="n"/>
+            <memory name="OPTION_SETTING_OTP_PBPS_NS_DUAL" type="ROM" start="0x06E20C40" size="0x00000008" access="r" security="n"/>
+            <memory name="OPTION_SETTING_OTP_PBPSD0_NS" type="ROM" start="0x06E20C80" size="0x00000004" access="r" security="n"/>
+            <memory name="OPTION_SETTING_DUALSEL" type="ROM" start="0x86C2E850" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_SAS" type="ROM" start="0x86C2E870" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BANKSEL_S" type="ROM" start="0x86C2E9B0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BLSEL_S" type="ROM" start="0x86C2E9C0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BANKSEL_SEL" type="ROM" start="0x86C2E9E0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BLSEL_SEL" type="ROM" start="0x86C2E9F0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BPSD0_S" type="ROM" start="0x86C9F080" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BLKSWP_S" type="ROM" start="0x86C9F100" size="0x00000010" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BPS_S" type="ROM" start="0x86C9F200" size="0x00000040" access="r" security="s"/>
+            <memory name="OPTION_SETTING_BPS_S_DUAL" type="ROM" start="0x86C9F300" size="0x00000020" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_FSBLCTRL0" type="ROM" start="0x86E00400" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_FSBLCTRL1" type="ROM" start="0x86E00404" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_FSBLCTRL2" type="ROM" start="0x86E00408" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SAMR" type="ROM" start="0x86E00414" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC00" type="ROM" start="0x86E00420" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC10" type="ROM" start="0x86E00430" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC01" type="ROM" start="0x86E00440" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC11" type="ROM" start="0x86E00450" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC02" type="ROM" start="0x86E00460" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC12" type="ROM" start="0x86E00470" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC03" type="ROM" start="0x86E00480" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SACC13" type="ROM" start="0x86E00490" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_SOTPMS_S" type="ROM" start="0x86E10610" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OFS0" type="ROM" start="0x86E10640" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OFS2" type="ROM" start="0x86E10644" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_MDE" type="ROM" start="0x86E1064C" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OFS1_S" type="ROM" start="0x86E107A0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OFS1_SEL" type="ROM" start="0x86E107D0" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_PBPS_S" type="ROM" start="0x86E10A00" size="0x00000010" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_PBPS_S_DUAL" type="ROM" start="0x86E10A40" size="0x00000008" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_PBPSD0_S" type="ROM" start="0x86E10A80" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_ZHUK" type="ROM" start="0x86E30E20" size="0x00000004" access="r" security="s"/>
+            <memory name="OPTION_SETTING_OTP_UMRECR" type="ROM" start="0x86E30E50" size="0x00000004" access="r" security="s"/>
+        </memories>
+        <peripherals>
+            <group name="ADC_B" start="0x87438000" size="0x00002300" info="A/D Converter">
+                <peripheral name="ADC_B0" start="0x87438000" size="0x00002300"/>
+                <peripheral name="ADC_B1" start="0x87438000" size="0x00002300"/>
+                <peripheral name="ADC_B2" start="0x87438000" size="0x00002300"/>
+            </group>
+            <peripheral name="BUS" start="0x8701D000" size="0x00001210" info="Buses"/>
+            <group name="CAC" start="0x87802400" size="0x00000080" info="Clock Frequency Accuracy Measurement Circuit">
+                <peripheral name="CAC0" start="0x87802400" size="0x00000080"/>
+                <peripheral name="CAC1" start="0x87802480" size="0x00000080"/>
+                <peripheral name="CAC2" start="0x87802500" size="0x00000080"/>
+            </group>
+            <group name="CANFD" start="0x87470000" size="0x00001800" info="CAN FD Module">
+                <peripheral name="CANFD0" start="0x87470000" size="0x00001800"/>
+            </group>
+            <group name="CANFDG" start="0x87480000" size="0x00000080" info="CAN FD Module">
+                <peripheral name="CANFDG0" start="0x87480000" size="0x00000080"/>
+                <peripheral name="CANFDG1" start="0x87480000" size="0x00000080"/>
+            </group>
+            <peripheral name="CGC" start="0x87019000" size="0x00000000" info="Clock Generation Circuit"/>
+            <group name="CMT" start="0x87826000" size="0x00000006" info="Compare Match Timer">
+                <peripheral name="CMT0" start="0x87826002" size="0x00000006"/>
+                <peripheral name="CMT1" start="0x87826008" size="0x00000006"/>
+                <peripheral name="CMT2" start="0x87826012" size="0x00000006"/>
+                <peripheral name="CMT3" start="0x87826018" size="0x00000006"/>
+            </group>
+            <group name="CMTW" start="0x87826100" size="0x00000040" info="Compare Match Timer W">
+                <peripheral name="CMTW0" start="0x87826100" size="0x00000040"/>
+                <peripheral name="CMTW1" start="0x87826140" size="0x00000040"/>
+            </group>
+            <peripheral name="CPSCU" start="0x87018000" size="0x00001000" info="Arithmetic Unit for Trigonometric Functions"/>
+            <peripheral name="CRC" start="0x87410000" size="0x0000000A" info="CRC Calculator"/>
+            <group name="DAC_B" start="0x87833000" size="0x00000100" info="D/A Converter">
+                <peripheral name="DAC_B0" start="0x87833000" size="0x00000100"/>
+                <peripheral name="DAC_B1" start="0x87833100" size="0x00000100"/>
+            </group>
+            <peripheral name="DMA" start="0x87007800" size="0x00000001" info="DMA Controller Common"/>
+            <group name="DMA_DMAC" start="0x87007000" size="0x00000040" info="DMA Controller">
+                <peripheral name="DMA_DMAC0" start="0x87007000" size="0x00000040"/>
+                <peripheral name="DMA_DMAC1" start="0x87007040" size="0x00000040"/>
+                <peripheral name="DMA_DMAC2" start="0x87007080" size="0x00000040"/>
+                <peripheral name="DMA_DMAC3" start="0x870070C0" size="0x00000040"/>
+                <peripheral name="DMA_DMAC4" start="0x87007100" size="0x00000040"/>
+                <peripheral name="DMA_DMAC5" start="0x87007140" size="0x00000040"/>
+                <peripheral name="DMA_DMAC6" start="0x87007180" size="0x00000040"/>
+                <peripheral name="DMA_DMAC7" start="0x870071C0" size="0x00000040"/>
+            </group>
+            <group name="EXDMAC" start="0x8701A000" size="0x00000040" info="EXDMA Controller">
+                <peripheral name="EXDMAC0" start="0x8701A000" size="0x00000040"/>
+                <peripheral name="EXDMAC1" start="0x8701A040" size="0x00000040"/>
+            </group>
+            <group name="DOC" start="0x87411000" size="0x00000018" info="Data Operation Circuit">
+                <peripheral name="DOC0" start="0x87411000" size="0x00000018"/>
+            </group>
+            <group name="DSMIF" start="0x8742A000" size="0x00000800" info="Delta-Sigma Modulator Interface">
+                <peripheral name="DSMIF0" start="0x8742A000" size="0x00000800"/>
+                <peripheral name="DSMIF1" start="0x8742A800" size="0x00000800"/>
+            </group>
+            <peripheral name="DTC" start="0x87007C00" size="0x00000030" info="Data Transfer Controller"/>
+            <peripheral name="ELC" start="0x87801000" size="0x00000270" info="Event Link Controller">
+                <slot name="CMT1"/>
+                <slot name="CMTW0"/>
+                <slot name="TMR0"/>
+                <slot name="TMR1"/>
+                <slot name="TMR2"/>
+                <slot name="TMR3"/>
+                <slot name="GPTW_A"/>
+                <slot name="GPTW_B"/>
+                <slot name="GPTW_C"/>
+                <slot name="GPTW_D"/>
+                <slot name="GPTW_E"/>
+                <slot name="GPTW_F"/>
+                <slot name="GPTW_G"/>
+                <slot name="GPTW_H"/>
+                <slot name="IOPORTB"/>
+                <slot name="IOPORTC"/>
+                <slot name="IOPORTD"/>
+                <slot name="IOPORTE"/>
+                <slot name="ADC0"/>
+                <slot name="ADC1"/>
+                <slot name="ADC2"/>
+                <slot name="ADC3"/>
+                <slot name="ADC4"/>
+                <slot name="ADC5"/>
+                <slot name="ADC6"/>
+                <slot name="ADC7"/>
+                <slot name="ADC8"/>
+                <slot name="DAC0"/>
+                <slot name="DAC1"/>
+                <slot name="I3C"/>
+                <slot name="GPTP_CAPTURE0"/>
+                <slot name="GPTP_CAPTURE1"/>
+                <slot name="ESC_LATCH0"/>
+                <slot name="ESC_LATCH1"/>
+                <slot name="DSMIF0_CAP_TRG0"/>
+                <slot name="DSMIF0_CAP_TRG1"/>
+                <slot name="DSMIF0_CAP_TRG2"/>
+                <slot name="DSMIF0_CAP_TRG3"/>
+                <slot name="DSMIF0_CAP_TRG4"/>
+                <slot name="DSMIF0_CAP_TRG5"/>
+                <slot name="DSMIF0_CDCNT_INT_TRG0"/>
+                <slot name="DSMIF0_CDCNT_INT_TRG1"/>
+                <slot name="DSMIF0_CDCNT_INT_TRG2"/>
+                <slot name="DSMIF1_CAP_TRG0"/>
+                <slot name="DSMIF1_CAP_TRG1"/>
+                <slot name="DSMIF1_CAP_TRG2"/>
+                <slot name="DSMIF1_CAP_TRG3"/>
+                <slot name="DSMIF1_CAP_TRG4"/>
+                <slot name="DSMIF1_CAP_TRG5"/>
+                <slot name="DSMIF1_CDCNT_INT_TRG1"/>
+                <slot name="DSMIF1_CDCNT_INT_TRG2"/>
+                <slot name="DSMIF1_CDCNT_INT_TRG3"/>
+                <slot name="PCIF0_ELC_IN"/>
+                <slot name="PCIF0_PEK_IN"/>
+                <slot name="PCIF0_VLY_IN"/>
+                <slot name="PCIF1_ELC_IN"/>
+                <slot name="PCIF1_PEK_IN"/>
+                <slot name="PCIF1_VLY_IN"/>
+                <slot name="ICU1"/>
+                <slot name="ICU2"/>
+                <slot name="ICU3"/>
+                <slot name="ICU4"/>
+            </peripheral>
+            <group name="ESC" start="0x874A0000" size="0x00003000" info="EtherCAT Slave Controller">
+                <peripheral name="ESC0" start="0x874A0000" size="0x00003000"/>
+                <peripheral name="ESC1" start="0x874A0000" size="0x00003000"/>
+            </group>
+            <group name="ESWM" start="0x874C8000" size="0x00001000" info="Ethernet Module">
+                <peripheral name="ESWM0" start="0x874C8000" size="0x00001000"/>
+                <peripheral name="ESWM1" start="0x874C8000" size="0x00001000"/>
+            </group>
+            <group name="GPT" start="0x8742C000" size="0x00000100" info="General PWM Timer">
+                <peripheral name="GPT0" start="0x8742C000" size="0x00000100"/>
+                <peripheral name="GPT1" start="0x8742C100" size="0x00000100"/>
+                <peripheral name="GPT2" start="0x8742C200" size="0x00000100"/>
+                <peripheral name="GPT3" start="0x8742C300" size="0x00000100"/>
+                <peripheral name="GPT4" start="0x8742C400" size="0x00000100"/>
+                <peripheral name="GPT5" start="0x8742C500" size="0x00000100"/>
+                <peripheral name="GPT6" start="0x8742C600" size="0x00000100"/>
+                <peripheral name="GPT7" start="0x8742C700" size="0x00000100"/>
+                <peripheral name="GPT8" start="0x8742C800" size="0x00000100"/>
+                <peripheral name="GPT9" start="0x8742C900" size="0x00000100"/>
+                <peripheral name="GPT10" start="0x8742CA00" size="0x00000100"/>
+                <peripheral name="GPT11" start="0x8742CB00" size="0x00000100"/>
+                <peripheral name="GPT12" start="0x8742CC00" size="0x00000100"/>
+                <peripheral name="GPT13" start="0x8742CD00" size="0x00000100"/>
+                <peripheral name="GPT14" start="0x8742CE00" size="0x00000100"/>
+                <peripheral name="GPT15" start="0x8742CF00" size="0x00000100"/>
+            </group>
+            <peripheral name="GPT_GTCLK" start="0x8742BF10" size="0x00000004" info="General PWM Timer Clock"/>
+            <group name="HRPWM" start="0x87424000" size="0x38" info="High Resolution PWM Waveform Generation Circuit">
+                <peripheral name="GPT_HRPWM" start="0x87424000" size="0x38"/>
+            </group>
+            <peripheral name="GPT_OPS" start="0x8742BF00" size="0x00000010" info="Output Phase Switching"/>
+            <group name="GPT_POEG" start="0x87412000" size="0x00000100" info="Port Output Enable for GPT">
+                <peripheral name="GPT_POEG0" start="0x87412000" size="0x00000100"/>
+                <peripheral name="GPT_POEG1" start="0x87412100" size="0x00000100"/>
+                <peripheral name="GPT_POEG2" start="0x87412200" size="0x00000100"/>
+                <peripheral name="GPT_POEG3" start="0x87412300" size="0x00000100"/>
+            </group>
+            <group name="I3C" start="0x8745F000" size="0x00000400" info="I3C Bus Interface">
+                <peripheral name="I3C0" start="0x8745F000" size="0x00000400"/>
+            </group>
+            <group name="IIC" start="0x8745F000" size="0x00000400" info="I2C-bus Interface">
+                <peripheral name="IIC0" start="0x8745F000" size="0x00000400"/>
+                <peripheral name="IIC1" start="0x8745F400" size="0x00000400"/>
+                <peripheral name="IIC2" start="0x8745F800" size="0x00000400"/>
+            </group>
+            <peripheral name="ICU" start="0x87006000" size="0x00001000" info="Interrupt Controller">
+                <slot name="IRQ0"/>
+                <slot name="IRQ1"/>
+                <slot name="IRQ2"/>
+                <slot name="IRQ3"/>
+                <slot name="IRQ4"/>
+                <slot name="IRQ5"/>
+                <slot name="IRQ6"/>
+                <slot name="IRQ7"/>
+                <slot name="IRQ8"/>
+                <slot name="IRQ9"/>
+                <slot name="IRQ10"/>
+                <slot name="IRQ11"/>
+                <slot name="IRQ12"/>
+                <slot name="IRQ13"/>
+                <slot name="IRQ14"/>
+                <slot name="IRQ15"/>
+                <slot name="IRQ16"/>
+                <slot name="IRQ17"/>
+                <slot name="IRQ18"/>
+                <slot name="IRQ19"/>
+                <slot name="IRQ20"/>
+                <slot name="IRQ21"/>
+                <slot name="IRQ22"/>
+                <slot name="IRQ23"/>
+                <slot name="IRQ24"/>
+                <slot name="IRQ25"/>
+                <slot name="IRQ26"/>
+                <slot name="IRQ27"/>
+                <slot name="IRQ28"/>
+                <slot name="IRQ29"/>
+                <slot name="IRQ30"/>
+                <slot name="IRQ31"/>
+                <slot name="IRQ32"/>
+                <slot name="IRQ33"/>
+                <slot name="IRQ34"/>
+                <slot name="IRQ35"/>
+                <slot name="IRQ36"/>
+                <slot name="IRQ37"/>
+                <slot name="IRQ38"/>
+                <slot name="IRQ39"/>
+                <slot name="IRQ40"/>
+                <slot name="IRQ41"/>
+                <slot name="IRQ42"/>
+                <slot name="IRQ43"/>
+                <slot name="IRQ44"/>
+                <slot name="IRQ45"/>
+                <slot name="IRQ46"/>
+                <slot name="IRQ47"/>
+                <slot name="IRQ48"/>
+                <slot name="IRQ49"/>
+                <slot name="IRQ50"/>
+                <slot name="IRQ51"/>
+                <slot name="IRQ52"/>
+                <slot name="IRQ53"/>
+                <slot name="IRQ54"/>
+                <slot name="IRQ55"/>
+                <slot name="IRQ56"/>
+                <slot name="IRQ57"/>
+                <slot name="IRQ58"/>
+                <slot name="IRQ59"/>
+                <slot name="IRQ60"/>
+                <slot name="IRQ61"/>
+                <slot name="IRQ62"/>
+                <slot name="IRQ63"/>
+                <slot name="IRQ64"/>
+                <slot name="IRQ65"/>
+                <slot name="IRQ66"/>
+                <slot name="IRQ67"/>
+                <slot name="IRQ68"/>
+                <slot name="IRQ69"/>
+                <slot name="IRQ70"/>
+                <slot name="IRQ71"/>
+                <slot name="IRQ72"/>
+                <slot name="IRQ73"/>
+                <slot name="IRQ74"/>
+                <slot name="IRQ75"/>
+                <slot name="IRQ76"/>
+                <slot name="IRQ77"/>
+                <slot name="IRQ78"/>
+                <slot name="IRQ79"/>
+                <slot name="IRQ80"/>
+                <slot name="IRQ81"/>
+                <slot name="IRQ82"/>
+                <slot name="IRQ83"/>
+                <slot name="IRQ84"/>
+                <slot name="IRQ85"/>
+                <slot name="IRQ86"/>
+                <slot name="IRQ87"/>
+                <slot name="IRQ88"/>
+                <slot name="IRQ89"/>
+                <slot name="IRQ90"/>
+                <slot name="IRQ91"/>
+                <slot name="IRQ92"/>
+                <slot name="IRQ93"/>
+                <slot name="IRQ94"/>
+                <slot name="IRQ95"/>
+                <slot name="IRQ96"/>
+                <slot name="IRQ97"/>
+                <slot name="IRQ98"/>
+                <slot name="IRQ99"/>
+                <slot name="IRQ100"/>
+                <slot name="IRQ101"/>
+                <slot name="IRQ102"/>
+                <slot name="IRQ103"/>
+                <slot name="IRQ104"/>
+                <slot name="IRQ105"/>
+                <slot name="IRQ106"/>
+                <slot name="IRQ107"/>
+                <slot name="IRQ108"/>
+                <slot name="IRQ109"/>
+                <slot name="IRQ110"/>
+                <slot name="IRQ111"/>
+                <slot name="IRQ112"/>
+                <slot name="IRQ113"/>
+                <slot name="IRQ114"/>
+                <slot name="IRQ115"/>
+                <slot name="IRQ116"/>
+                <slot name="IRQ117"/>
+                <slot name="IRQ118"/>
+                <slot name="IRQ119"/>
+                <slot name="IRQ120"/>
+                <slot name="IRQ121"/>
+                <slot name="IRQ122"/>
+                <slot name="IRQ123"/>
+                <slot name="IRQ124"/>
+                <slot name="IRQ125"/>
+                <slot name="IRQ126"/>
+                <slot name="IRQ127"/>
+                <slot name="IRQ128"/>
+                <slot name="IRQ129"/>
+                <slot name="IRQ130"/>
+                <slot name="IRQ131"/>
+                <slot name="IRQ132"/>
+                <slot name="IRQ133"/>
+                <slot name="IRQ134"/>
+                <slot name="IRQ135"/>
+                <slot name="IRQ136"/>
+                <slot name="IRQ137"/>
+                <slot name="IRQ138"/>
+                <slot name="IRQ139"/>
+                <slot name="IRQ140"/>
+                <slot name="IRQ141"/>
+                <slot name="IRQ142"/>
+                <slot name="IRQ143"/>
+                <slot name="IRQ144"/>
+                <slot name="IRQ145"/>
+                <slot name="IRQ146"/>
+                <slot name="IRQ147"/>
+                <slot name="IRQ148"/>
+                <slot name="IRQ149"/>
+                <slot name="IRQ150"/>
+                <slot name="IRQ151"/>
+                <slot name="IRQ152"/>
+                <slot name="IRQ153"/>
+                <slot name="IRQ154"/>
+                <slot name="IRQ155"/>
+                <slot name="IRQ156"/>
+                <slot name="IRQ157"/>
+                <slot name="IRQ158"/>
+                <slot name="IRQ159"/>
+                <slot name="IRQ160"/>
+                <slot name="IRQ161"/>
+                <slot name="IRQ162"/>
+                <slot name="IRQ163"/>
+                <slot name="IRQ164"/>
+                <slot name="IRQ165"/>
+                <slot name="IRQ166"/>
+                <slot name="IRQ167"/>
+                <slot name="IRQ168"/>
+                <slot name="IRQ169"/>
+                <slot name="IRQ170"/>
+                <slot name="IRQ171"/>
+                <slot name="IRQ172"/>
+                <slot name="IRQ173"/>
+                <slot name="IRQ174"/>
+                <slot name="IRQ175"/>
+                <slot name="IRQ176"/>
+                <slot name="IRQ177"/>
+                <slot name="IRQ178"/>
+                <slot name="IRQ179"/>
+                <slot name="IRQ180"/>
+                <slot name="IRQ181"/>
+                <slot name="IRQ182"/>
+                <slot name="IRQ183"/>
+                <slot name="IRQ184"/>
+                <slot name="IRQ185"/>
+                <slot name="IRQ186"/>
+                <slot name="IRQ187"/>
+                <slot name="IRQ188"/>
+                <slot name="IRQ189"/>
+                <slot name="IRQ190"/>
+                <slot name="IRQ191"/>
+                <slot name="IRQ192"/>
+                <slot name="IRQ193"/>
+                <slot name="IRQ194"/>
+                <slot name="IRQ195"/>
+                <slot name="IRQ196"/>
+                <slot name="IRQ197"/>
+                <slot name="IRQ198"/>
+                <slot name="IRQ199"/>
+                <slot name="IRQ200"/>
+                <slot name="IRQ201"/>
+                <slot name="IRQ202"/>
+                <slot name="IRQ203"/>
+                <slot name="IRQ204"/>
+                <slot name="IRQ205"/>
+                <slot name="IRQ206"/>
+                <slot name="IRQ207"/>
+                <slot name="IRQ208"/>
+                <slot name="IRQ209"/>
+                <slot name="IRQ210"/>
+                <slot name="IRQ211"/>
+                <slot name="IRQ212"/>
+                <slot name="IRQ213"/>
+                <slot name="IRQ214"/>
+                <slot name="IRQ215"/>
+                <slot name="IRQ216"/>
+                <slot name="IRQ217"/>
+                <slot name="IRQ218"/>
+                <slot name="IRQ219"/>
+                <slot name="IRQ220"/>
+                <slot name="IRQ221"/>
+                <slot name="IRQ222"/>
+                <slot name="IRQ223"/>
+                <slot name="IRQ224"/>
+                <slot name="IRQ225"/>
+                <slot name="IRQ226"/>
+                <slot name="IRQ227"/>
+                <slot name="IRQ228"/>
+                <slot name="IRQ229"/>
+                <slot name="IRQ230"/>
+                <slot name="IRQ231"/>
+                <slot name="IRQ232"/>
+                <slot name="IRQ233"/>
+                <slot name="IRQ234"/>
+                <slot name="IRQ235"/>
+                <slot name="IRQ236"/>
+                <slot name="IRQ237"/>
+                <slot name="IRQ238"/>
+                <slot name="IRQ239"/>
+                <slot name="IRQ240"/>
+                <slot name="IRQ241"/>
+                <slot name="IRQ242"/>
+                <slot name="IRQ243"/>
+                <slot name="IRQ244"/>
+                <slot name="IRQ245"/>
+                <slot name="IRQ246"/>
+                <slot name="IRQ247"/>
+                <slot name="IRQ248"/>
+                <slot name="IRQ249"/>
+                <slot name="IRQ250"/>
+                <slot name="IRQ251"/>
+                <slot name="IRQ252"/>
+                <slot name="IRQ253"/>
+                <slot name="IRQ254"/>
+                <slot name="IRQ255"/>
+            </peripheral>
+            <peripheral name="ICU_EXT_IRQ" start="0x87006000" size="0x00000001" info="Interrupt Controller (External Pins Only)">
+                <slot name="ICU_EXT_IRQ0"/>
+                <slot name="ICU_EXT_IRQ1"/>
+                <slot name="ICU_EXT_IRQ2"/>
+                <slot name="ICU_EXT_IRQ3"/>
+                <slot name="ICU_EXT_IRQ4"/>
+                <slot name="ICU_EXT_IRQ5"/>
+                <slot name="ICU_EXT_IRQ6"/>
+                <slot name="ICU_EXT_IRQ7"/>
+                <slot name="ICU_EXT_IRQ8"/>
+                <slot name="ICU_EXT_IRQ9"/>
+                <slot name="ICU_EXT_IRQ10"/>
+                <slot name="ICU_EXT_IRQ11"/>
+                <slot name="ICU_EXT_IRQ12"/>
+                <slot name="ICU_EXT_IRQ13"/>
+                <slot name="ICU_EXT_IRQ14"/>
+                <slot name="ICU_EXT_IRQ15"/>
+                <slot name="ICU_EXT_IRQ16"/>
+                <slot name="ICU_EXT_IRQ17"/>
+                <slot name="ICU_EXT_IRQ18"/>
+                <slot name="ICU_EXT_IRQ19"/>
+                <slot name="ICU_EXT_IRQ20"/>
+                <slot name="ICU_EXT_IRQ21"/>
+                <slot name="ICU_EXT_IRQ22"/>
+                <slot name="ICU_EXT_IRQ23"/>
+                <slot name="ICU_EXT_IRQ24"/>
+                <slot name="ICU_EXT_IRQ25"/>
+                <slot name="ICU_EXT_IRQ26"/>
+                <slot name="ICU_EXT_IRQ27"/>
+                <slot name="ICU_EXT_IRQ28"/>
+                <slot name="ICU_EXT_IRQ29"/>
+                <slot name="ICU_EXT_IRQ30"/>
+                <slot name="ICU_EXT_IRQ31"/>
+            </peripheral>
+            <group name="IWDT" start="0x87802200" size="0x0000000A" info="Independent Watchdog Timer">
+                <peripheral name="IWDT0" start="0x87802200" size="0x0000000A"/>
+            </group>
+            <group name="MPU" start="0x81000800" size="0x00000800" info="Memory Protection Unit">
+                <peripheral name="MPU0" start="0x81000800" size="0x00000800"/>
+            </group>
+            <peripheral name="MRMS" start="0x8709C000" size="0x00003806" info="MRAM System Register"/>
+            <peripheral name="MSTP" start="0x87803000" size="0x00000018" info="System-Module Stop"/>
+            <group name="XSPI" start="0x87867000" size="0x00000400" info="Expanded Serial Peripheral Interface">
+                <peripheral name="XSPI0" start="0x87867000" size="0x00000400"/>
+                <peripheral name="XSPI1" start="0x87867400" size="0x00000400"/>
+            </group>
+            <group name="PCIF" start="0x87827000" size="0x00000080" info="Phase-Counting Interface">
+                <peripheral name="PCIF0" start="0x87827000" size="0x00000080"/>
+                <peripheral name="PCIF1" start="0x87827080" size="0x00000080"/>
+            </group>
+            <group name="PDC" start="0x87841000" size="0x0000001A" info="Parallel Data Capture Unit">
+                <peripheral name="PDC0" start="0x87841000" size="0x0000001A"/>
+            </group>
+            <group name="PDM" start="0x87856000" size="0x000001F0" info="Pulse Density Modulator Interface">
+                <peripheral name="PDM0" start="0x87856000" size="0x000001F0"/>
+            </group>
+            <peripheral name="PFS" start="0x87C00800" size="0x00000440" info="Pin Function Control Register"/>
+            <peripheral name="PIO" start="0x87806000" size="0x00000060" info="Software Configurable 32-Bit Programmable I/O Port"/>
+            <group name="PORT" start="0x87C00000" size="0x00000020" info="I/O Ports">
+                <peripheral name="PORT0" start="0x87C00000" size="0x00000020">
+                    <slot name="P000"/>
+                    <slot name="P001"/>
+                    <slot name="P002"/>
+                    <slot name="P003"/>
+                    <slot name="P004"/>
+                    <slot name="P005"/>
+                    <slot name="P006"/>
+                    <slot name="P007"/>
+                    <slot name="P008"/>
+                    <slot name="P009"/>
+                    <slot name="P010"/>
+                    <slot name="P011"/>
+                    <slot name="P012"/>
+                    <slot name="P013"/>
+                    <slot name="P014"/>
+                    <slot name="P015"/>
+                </peripheral>
+                <peripheral name="PORT1" start="0x87C00020" size="0x00000020">
+                    <slot name="P100"/>
+                    <slot name="P101"/>
+                    <slot name="P102"/>
+                    <slot name="P103"/>
+                    <slot name="P104"/>
+                    <slot name="P105"/>
+                    <slot name="P106"/>
+                    <slot name="P107"/>
+                    <slot name="P108"/>
+                    <slot name="P109"/>
+                    <slot name="P110"/>
+                    <slot name="P111"/>
+                    <slot name="P112"/>
+                    <slot name="P113"/>
+                    <slot name="P114"/>
+                    <slot name="P115"/>
+                </peripheral>
+                <peripheral name="PORT2" start="0x87C00040" size="0x00000020">
+                    <slot name="P200"/>
+                    <slot name="P201"/>
+                    <slot name="P202"/>
+                    <slot name="P203"/>
+                    <slot name="P204"/>
+                    <slot name="P205"/>
+                    <slot name="P206"/>
+                    <slot name="P207"/>
+                    <slot name="P208"/>
+                    <slot name="P209"/>
+                    <slot name="P210"/>
+                    <slot name="P211"/>
+                    <slot name="P212"/>
+                    <slot name="P213"/>
+                    <slot name="P214"/>
+                    <slot name="P215"/>
+                </peripheral>
+                <peripheral name="PORT3" start="0x87C00060" size="0x00000020">
+                    <slot name="P300"/>
+                    <slot name="P301"/>
+                    <slot name="P302"/>
+                    <slot name="P303"/>
+                    <slot name="P304"/>
+                    <slot name="P305"/>
+                    <slot name="P306"/>
+                    <slot name="P307"/>
+                    <slot name="P308"/>
+                    <slot name="P309"/>
+                    <slot name="P310"/>
+                    <slot name="P311"/>
+                    <slot name="P312"/>
+                    <slot name="P315"/>
+                </peripheral>
+                <peripheral name="PORT4" start="0x87C00080" size="0x00000020">
+                    <slot name="P400"/>
+                    <slot name="P401"/>
+                    <slot name="P402"/>
+                    <slot name="P403"/>
+                    <slot name="P404"/>
+                    <slot name="P405"/>
+                    <slot name="P406"/>
+                    <slot name="P407"/>
+                    <slot name="P408"/>
+                    <slot name="P409"/>
+                    <slot name="P410"/>
+                    <slot name="P411"/>
+                    <slot name="P412"/>
+                    <slot name="P413"/>
+                    <slot name="P414"/>
+                    <slot name="P415"/>
+                </peripheral>
+                <peripheral name="PORT5" start="0x87C000A0" size="0x00000020">
+                    <slot name="P500"/>
+                    <slot name="P501"/>
+                    <slot name="P502"/>
+                    <slot name="P503"/>
+                    <slot name="P504"/>
+                    <slot name="P505"/>
+                    <slot name="P506"/>
+                    <slot name="P507"/>
+                    <slot name="P508"/>
+                    <slot name="P509"/>
+                    <slot name="P510"/>
+                    <slot name="P511"/>
+                    <slot name="P512"/>
+                    <slot name="P513"/>
+                    <slot name="P514"/>
+                    <slot name="P515"/>
+                </peripheral>
+                <peripheral name="PORT6" start="0x87C000C0" size="0x00000020">
+                    <slot name="P600"/>
+                    <slot name="P601"/>
+                    <slot name="P602"/>
+                    <slot name="P603"/>
+                    <slot name="P604"/>
+                    <slot name="P605"/>
+                    <slot name="P606"/>
+                    <slot name="P607"/>
+                </peripheral>
+                <peripheral name="PORT7" start="0x87C000E0" size="0x00000020">
+                    <slot name="P700"/>
+                    <slot name="P701"/>
+                    <slot name="P702"/>
+                    <slot name="P703"/>
+                    <slot name="P704"/>
+                    <slot name="P705"/>
+                    <slot name="P706"/>
+                    <slot name="P707"/>
+                    <slot name="P708"/>
+                    <slot name="P709"/>
+                    <slot name="P710"/>
+                    <slot name="P711"/>
+                    <slot name="P712"/>
+                    <slot name="P713"/>
+                    <slot name="P714"/>
+                    <slot name="P715"/>
+                </peripheral>
+                <peripheral name="PORT8" start="0x87C00100" size="0x00000020">
+                    <slot name="P800"/>
+                    <slot name="P801"/>
+                    <slot name="P802"/>
+                    <slot name="P803"/>
+                    <slot name="P804"/>
+                    <slot name="P805"/>
+                    <slot name="P806"/>
+                    <slot name="P807"/>
+                </peripheral>
+                <peripheral name="PORT9" start="0x87C00120" size="0x00000020">
+                    <slot name="P900"/>
+                    <slot name="P901"/>
+                    <slot name="P902"/>
+                    <slot name="P903"/>
+                    <slot name="P904"/>
+                    <slot name="P905"/>
+                    <slot name="P906"/>
+                    <slot name="P907"/>
+                </peripheral>
+                <peripheral name="PORTA" start="0x87C00140" size="0x00000020">
+                    <slot name="PA00"/>
+                    <slot name="PA01"/>
+                    <slot name="PA02"/>
+                    <slot name="PA03"/>
+                    <slot name="PA04"/>
+                    <slot name="PA05"/>
+                    <slot name="PA06"/>
+                    <slot name="PA07"/>
+                </peripheral>
+                <peripheral name="PORTB" start="0x87C00160" size="0x00000020">
+                    <slot name="PB00"/>
+                    <slot name="PB01"/>
+                    <slot name="PB02"/>
+                    <slot name="PB03"/>
+                    <slot name="PB04"/>
+                    <slot name="PB05"/>
+                    <slot name="PB06"/>
+                    <slot name="PB07"/>
+                </peripheral>
+                <peripheral name="PORTC" start="0x87C00180" size="0x00000020">
+                    <slot name="PC00"/>
+                    <slot name="PC01"/>
+                    <slot name="PC02"/>
+                    <slot name="PC03"/>
+                    <slot name="PC04"/>
+                    <slot name="PC05"/>
+                    <slot name="PC06"/>
+                    <slot name="PC07"/>
+                </peripheral>
+                <peripheral name="PORTD" start="0x87C001A0" size="0x00000020">
+                    <slot name="PD00"/>
+                    <slot name="PD01"/>
+                    <slot name="PD02"/>
+                    <slot name="PD03"/>
+                    <slot name="PD04"/>
+                    <slot name="PD05"/>
+                    <slot name="PD06"/>
+                    <slot name="PD07"/>
+                </peripheral>
+                <peripheral name="PORTE" start="0x87C001C0" size="0x00000020">
+                    <slot name="PE00"/>
+                    <slot name="PE01"/>
+                    <slot name="PE02"/>
+                    <slot name="PE03"/>
+                    <slot name="PE04"/>
+                    <slot name="PE05"/>
+                    <slot name="PE06"/>
+                    <slot name="PE07"/>
+                </peripheral>
+                <peripheral name="PORTF" start="0x87C001E0" size="0x00000020">
+                    <slot name="PF00"/>
+                    <slot name="PF01"/>
+                    <slot name="PF02"/>
+                    <slot name="PF03"/>
+                    <slot name="PF04"/>
+                    <slot name="PF05"/>
+                    <slot name="PF06"/>
+                    <slot name="PF07"/>
+                    <slot name="PF08"/>
+                    <slot name="PF09"/>
+                </peripheral>
+                <peripheral name="PORTG" start="0x87C00200" size="0x00000020">
+                    <slot name="PG00"/>
+                    <slot name="PG01"/>
+                    <slot name="PG02"/>
+                    <slot name="PG03"/>
+                    <slot name="PG04"/>
+                    <slot name="PG05"/>
+                    <slot name="PG06"/>
+                    <slot name="PG07"/>
+                    <slot name="PG08"/>
+                    <slot name="PG09"/>
+                    <slot name="PG10"/>
+                    <slot name="PG11"/>
+                    <slot name="PG12"/>
+                    <slot name="PG13"/>
+                    <slot name="PG14"/>
+                    <slot name="PG15"/>
+                </peripheral>
+            </group>
+            <peripheral name="PSCU" start="0x87804000" size="0x00000044" info="Peripheral Security Control Unit"/>
+            <group name="PVD" start="0x87019000" size="0x00000000" info="Programmable Voltage Detection Circuit">
+                <peripheral name="PVD1" start="0x87019000" size="0x00000000"/>
+                <peripheral name="PVD2" start="0x87019000" size="0x00000000"/>
+            </group>
+            <group name="RMAC" start="0x874CB000" size="0x00001000" info="Ethernet MAC">
+                <peripheral name="RMAC0" start="0x874CB000" size="0x00001000"/>
+                <peripheral name="RMAC1" start="0x874CD000" size="0x00001000"/>
+            </group>
+            <peripheral name="RSIP" start="0x00000000" size="0x00000000" info="Renesas Secure IP"/>
+            <peripheral name="RTC" start="0x87802000" size="0x0000007E" info="Realtime Clock"/>
+            <group name="SCI_B" start="0x87458000" size="0x00000100" info="Serial Communications Interface">
+                <peripheral name="SCI_B0" start="0x87458000" size="0x00000100"/>
+                <peripheral name="SCI_B1" start="0x87458100" size="0x00000100"/>
+                <peripheral name="SCI_B2" start="0x87458200" size="0x00000100"/>
+                <peripheral name="SCI_B3" start="0x87458300" size="0x00000100"/>
+                <peripheral name="SCI_B4" start="0x87458400" size="0x00000100"/>
+                <peripheral name="SCI_B5" start="0x87458500" size="0x00000100"/>
+                <peripheral name="SCI_B6" start="0x87458600" size="0x00000100"/>
+                <peripheral name="SCI_B7" start="0x87458700" size="0x00000100"/>
+                <peripheral name="SCI_B8" start="0x87458800" size="0x00000100"/>
+                <peripheral name="SCI_B9" start="0x87458900" size="0x00000100"/>
+                <peripheral name="SCI_B10" start="0x87458A00" size="0x00000100"/>
+                <peripheral name="SCI_B11" start="0x87458B00" size="0x00000100"/>
+                <peripheral name="SCI_B12" start="0x87458C00" size="0x00000100"/>
+            </group>
+            <group name="SDHI" start="0x87852000" size="0x000001E4" info="SD/MMC Host Interface">
+                <peripheral name="SDHI0" start="0x87852000" size="0x000001E4"/>
+            </group>
+            <group name="SPI_B" start="0x8745C000" size="0x00000100" info="Serial Peripheral Interface">
+                <peripheral name="SPI_B0" start="0x8745C000" size="0x00000100"/>
+                <peripheral name="SPI_B1" start="0x8745C100" size="0x00000100"/>
+                <peripheral name="SPI_B2" start="0x8745C200" size="0x00000100"/>
+            </group>
+            <group name="SSIE" start="0x8785D000" size="0x00000100" info="Serial Sound Interface">
+                <peripheral name="SSIE0" start="0x8785D000" size="0x00000100"/>
+                <peripheral name="SSIE1" start="0x8785D100" size="0x00000100"/>
+            </group>
+            <peripheral name="SYSTEM" start="0x87019000" size="0x00001000" info="System Pins"/>
+            <peripheral name="TSD" start="0x86C12DA0" size="0x00000008" info="Temperature Sensor Data"/>
+            <group name="TMR" start="0x87825000" size="0x00000010" info="8-Bit Timer">
+                <peripheral name="TMR0" start="0x87825000" size="0x00000010"/>
+                <peripheral name="TMR1" start="0x87825000" size="0x00000010"/>
+                <peripheral name="TMR2" start="0x87825000" size="0x00000010"/>
+                <peripheral name="TMR3" start="0x87825000" size="0x00000010"/>
+            </group>
+            <peripheral name="TSN" start="0x87835000" size="0x00000002" info="Temperature Sensor"/>
+            <group name="USB" start="0x87850000" size="0x00000400" info="USB 2.0 Full-Speed Host/Function Module">
+                <peripheral name="USB0" start="0x87850000" size="0x00000400"/>
+            </group>
+            <peripheral name="USB_FS" start="0x87850000" size="0x00000400" info="USB 2.0 Full-Speed Host/Function Module"/>
+            <peripheral name="USB_HS" start="0x87451000" size="0x0000016C" info="USB 2.0 High-Speed Host/Function Module"/>
+            <group name="WDT" start="0x87802600" size="0x0000000A" info="Watchdog Timer">
+                <peripheral name="WDT0" start="0x87802600" size="0x0000000A"/>
+            </group>
+        </peripherals>
+    </resources>
+</rzone>
